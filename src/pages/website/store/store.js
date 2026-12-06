@@ -42,8 +42,8 @@ const ALL_PRODUCTS = [
     price: "", image: wmedsfk, badge: "New", showBuyLinks: true,
     brief: "An anthology of authentic Kaduna stories",
     buyLinks: [
-      { label: "Jolevi",   href: "jolevi.com/store" },
-      { label: "RH Books", href: "jolevi.com/store" },
+      { label: "Jolevi",   href: "/store" },
+      { label: "RH Books", href: "/store" },
     ],
   },
   {

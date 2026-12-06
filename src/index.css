@@ -12,12 +12,33 @@ code {
     monospace;
 }
 
-
 @media (max-width: 767px) {
   .LandingPageHeroBg {
+    position: relative;
+    display: block !important;
     height: auto !important;
     min-height: 0 !important;
-    padding: 2.5rem 0 3rem;
+    padding: 0 !important;
+    overflow: hidden;
+  }
+
+  .LandingPageHeroBg::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+  }
+
+  .LandingPageHeroBg .LandingPageHeroBgg {
+    position: relative;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 2.5rem 0 3rem !important;
+    background: none !important;
+  }
+
+  .mediumFont {
+    font-size: clamp(1.6rem, 7vw, 2.1rem) !important;
   }
 }
 
