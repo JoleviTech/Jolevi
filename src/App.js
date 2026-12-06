@@ -13,7 +13,8 @@ import Store from "./pages/website/store/store";
 //Author
 import { Authors } from "./pages/website/authors";
 import AnthologyLagos from "./pages/website/anthology/anthology-lagos";
-import { AnthologyKaduna } from "./pages/website/anthology/anthology-kaduna";
+import { AnthologyEntryKaduna } from "./pages/website/anthology/anthology-entry-kaduna";
+import AnthologyKaduna from "./pages/website/anthology/anthology-kaduna";
 import EventsPage from "./pages/website/events/events";
 
 import BookClub from "./pages/website/book-club/book-club";
@@ -41,7 +42,8 @@ function App() {
           element={<Navigate to="/books" replace />}
         />
         <Route path="/anthology-lagos" element={<AnthologyLagos />} />
-        <Route path="/anthology-kaduna" element={<AnthologyKaduna />} />
+        <Route path="/anthology-kaduna" element={<AnthologyEntryKaduna />} />
+        <Route path="/anthologykaduna" element={<AnthologyKaduna />} />
         <Route path="/events" element={<EventsPage />} />
         <Route path="/events/:eventId" element={<EventsPage />} />
 

@@ -13,13 +13,14 @@ const NAV_ITEMS = [
       { label: "Lagos", to: "/anthology-lagos" },
     ],
   },
-  {
-    label: "Store",
-    dropdown: [
-      { label: "Books", to: "/books" },
-      { label: "Cards", to: "/cards" },
-    ],
-  },
+  { label: "Store", to: "/store" },
+  // {
+  //   label: "Store",
+  //   dropdown: [
+  //     { label: "Books", to: "/books" },
+  //     { label: "Cards", to: "/cards" },
+  //   ],
+  // },
   { label: "Authors", to: "/authors" },
   { label: "Events", to: "/events" },
   { label: "Contact", to: "/contact" },

@@ -22,11 +22,10 @@ export const LandingPageHero = () => {
               Jolevi, Your Path to Authorship and Creative Collaboration.
             </p>
           </div>
-          <div className="ms-lg-5">
-            {/* <WorkWithUsBtn /> */}
-            <ChallengeBtn />
-            <WorkWithUsBtnn />
-          </div>
+       <div className="ms-lg-5">
+  <ChallengeBtn />
+  <WorkWithUsBtnn />
+</div>
         </div>
       </div>
     </div>

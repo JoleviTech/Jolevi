@@ -1,0 +1,105 @@
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.book-tile {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  border-radius: 22px;
+  transition: transform 0.3s ease;
+}
+
+.book-tile:hover {
+  transform: translateY(-6px);
+}
+
+.book-tile:nth-child(even) {
+  --tilt: 3deg;
+}
+
+.book-art {
+  display: grid;
+  place-items: center;
+  padding: 0.25rem 0 0.9rem;
+}
+
+.book-cover {
+  width: 88%;
+  mix-blend-mode: multiply;
+  transform: rotate(var(--tilt, -3deg));
+  transition: transform 0.35s ease;
+}
+
+.book-tile:hover .book-cover {
+  transform: rotate(0deg) scale(1.06);
+}
+
+.book-brief {
+  display: -webkit-box;
+ -webkit-line-clamp: 3;
+  min-height: 4.2em;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin: 0 0 0.5rem;
+  font-size: 0.88rem;
+  line-height: 1.4;
+  color: #3d3d3d;
+}
+
+.book-action {
+  margin-top: auto;
+}
+
+.book-action button {
+  margin: 0 !important;
+  padding: 0.3rem 1.1rem;
+  font-size: 0.85rem;
+}
+
+.books-more {
+  font-weight: 600;
+  color: #111;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 767px) {
+  .books-grid {
+    display: flex;
+    gap: 0.9rem;
+    margin: 0 -12px;
+    padding: 0 12px 4px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  .books-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .book-tile {
+    flex: 0 0 62%;
+    scroll-snap-align: start;
+  }
+}
+
+.book-action button.WorkWithUsBtnn {
+  margin: 0 !important;
+  padding: 0.3rem 1.1rem;
+  font-size: 0.85rem;
+  color: #111;
+  background: #fff;
+  border-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.book-action button.WorkWithUsBtnn:hover {
+  background: #111;
+  border-color: #111;
+  color: #fff;
+}

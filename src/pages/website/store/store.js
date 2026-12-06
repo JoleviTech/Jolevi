@@ -8,6 +8,9 @@ import gratitudeimg2 from "../../../assets/website/images/cards/gratitude2.jpeg"
 import gratitudeimg3 from "../../../assets/website/images/cards/gratitude3.jpeg";
 import confession2   from "../../../assets/website/images/cards/confession2.jpg";
 
+import wmedsfk from "../../../assets/website/images/books/WMEDSK.jpeg";
+import oisurvived from "../../../assets/website/images/books/OHISURVIVED.jpeg";
+
 const JOLEVI_FORM = "https://docs.google.com/forms/d/e/1FAIpQLSddijfqcoguOfqv5-QiE-jH4-g3LUnRrAA_qkp6Lo5NhK17iQ/viewform?usp=sharing&ouid=112731816547039664331";
 const CARDS_FORM  = "https://docs.google.com/forms/d/e/1FAIpQLSeF35YWFwfBVejIF5-2QhGPiYC2yJkDUz3z6l0gevWKBhPDDQ/viewform";
 const PER_PAGE    = 12;
@@ -16,7 +19,7 @@ const ALL_PRODUCTS = [
   {
     id: "toam", category: "Books", tag: "Memoir",
     title: "Threads of a Mind", subtitle: "Titi Ekundayo",
-    price: "₦10,000", image: toam, badge: "New", showBuyLinks: true,
+    price: "₦10,000", image: toam, showBuyLinks: true,
     brief: "A captivating exploration of consciousness, identity, and the intricate connections that weave through our thoughts and experiences.",
     buyLinks: [
       { label: "Jolevi",   href: JOLEVI_FORM },
@@ -26,11 +29,31 @@ const ALL_PRODUCTS = [
   {
     id: "wmedsfl", category: "Books", tag: "Anthology",
     title: "Wetin My Eyes Don See For Lagos", subtitle: "Various Authors",
-    price: "₦10,000", image: wmedsfl, badge: "New", showBuyLinks: true,
+    price: "₦10,000", image: wmedsfl, showBuyLinks: true,
     brief: "An anthology of authentic Lagos stories, capturing the vibrant spirit, struggles, and triumphs of life in Nigeria's most dynamic city.",
     buyLinks: [
       { label: "Jolevi",   href: JOLEVI_FORM },
       { label: "RH Books", href: "https://rhbooks.com.ng/product/wetin-my-eyes-don-see-for-lagos-an-anthology/" },
+    ],
+  },
+  {
+    id: "wmedsfk", category: "Books", tag: "Anthology",
+    title: "Wetin My Eyes Don See For Kaduna", subtitle: "Various Authors",
+    price: "", image: wmedsfk, badge: "New", showBuyLinks: true,
+    brief: "An anthology of authentic Kaduna stories",
+    buyLinks: [
+      { label: "Jolevi",   href: "jolevi.com/store" },
+      { label: "RH Books", href: "jolevi.com/store" },
+    ],
+  },
+  {
+    id: "oisurvived", category: "Books", tag: "",
+    title: "Oh! I Survived", subtitle: "",
+    price: "", image: oisurvived, badge: "New", showBuyLinks: true,
+    brief: "",
+    buyLinks: [
+      { label: "Jolevi",   href: "jolevi.com/store" },
+      { label: "RH Books", href: "jolevi.com/store" },
     ],
   },
   {
