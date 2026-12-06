@@ -11,20 +11,20 @@ export const LandingPageHero = () => {
     <div className="container-fluid LandingPageHeroBg d-flex align-items-center">
       <div className="container-fluid LandingPageHeroBgg d-flex pt-3 pb-4">
         <div className="row justify-content-start">
-          <div className="col-lg-8 col-md-8 col-sm-12 px-lg-5 ms-2">
-            <h1 className="d-none d-lg-block d-md-none d-sm-none d-xs-none textWhite bigFont">
-              Empowering Self-Publishers and Connecting Creatives
-            </h1>
-            <h2 className="d-xs-block d-sm-block d-md-block d-lg-none textWhite mediumFont">
-              Empowering Self-Publishers and Connecting Creatives
-            </h2>
-            <p className="mt-2 textWhite smallFont">
-              Jolevi, Your Path to Authorship and Creative Collaboration.
-            </p>
-          </div>
-       <div className="ms-lg-5">
-  <ChallengeBtn />
-  <WorkWithUsBtnn />
+         <div className="col-lg-8 col-md-8 col-sm-12 px-lg-5 ms-2">
+  <h1 className="d-none d-lg-block d-md-none d-sm-none d-xs-none textWhite bigFont">
+    Empowering Self-Publishers and Connecting Creatives
+  </h1>
+  <h2 className="d-xs-block d-sm-block d-md-block d-lg-none textWhite mediumFont">
+    Empowering Self-Publishers and Connecting Creatives
+  </h2>
+  <p className="mt-2 textWhite smallFont">
+    Jolevi, Your Path to Authorship and Creative Collaboration.
+  </p>
+  <div className="hero-actions">
+    <ChallengeBtn />
+    <WorkWithUsBtnn />
+  </div>
 </div>
         </div>
       </div>

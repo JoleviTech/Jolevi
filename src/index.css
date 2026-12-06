@@ -33,7 +33,7 @@ code {
     position: relative;
     height: auto !important;
     min-height: 0 !important;
-    padding: 2.5rem 0 3rem !important;
+    padding: 2.5rem 12px 3rem !important;
     background: none !important;
   }
 
@@ -156,4 +156,31 @@ code {
   margin: 0;
   font-size: 0.9rem;
   color: #6c757d;
+}
+
+@media (max-width: 767px) {
+  .hero-actions {
+    display: flex;
+    gap: 0.6rem;
+    margin-top: 1rem;
+  }
+
+  .hero-actions button {
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0.45rem 0.9rem !important;
+    font-size: 0.85rem !important;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 359px) {
+  .hero-actions {
+    gap: 0.4rem;
+  }
+
+  .hero-actions button {
+    padding: 0.4rem 0.6rem !important;
+    font-size: 0.78rem !important;
+  }
 }
