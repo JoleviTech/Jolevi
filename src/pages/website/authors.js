@@ -14,9 +14,9 @@ import samuel from "../../assets/website/images/authors/samuel.png";
 // Author 2
 import taiwo_jimoh from "../../assets/website/images/authors/taiwo-jimoh/taiwo-jimoh.jpg";
 import taiwo_jimoh_2 from "../../assets/website/images/authors/taiwo-jimoh/taiwo-jimoh-2.jpg";
-import taiwo_jimoh_3 from "../../assets/website/images/authors/taiwo-jimoh/taiwo-jimoh-3.jpg";
+import taiwo_jimoh_3 from "../../assets/website/images/authors/taiwo-jimoh/taiwo-jimoh-5.jpg";
 import taiwo_jimoh_4 from "../../assets/website/images/authors/taiwo-jimoh/taiwo-jimoh-4.jpg";
-import oh_i_survived from "../../assets/website/images/authors/taiwo-jimoh/oh-i-survived.png";
+import oh_i_survived from "../../assets/website/images/authors/taiwo-jimoh/OHISURVIVED.jpeg";
 
 // ─────────────────────────────────────────────────────────────────────────────
 // AUTHORS DATA
@@ -143,9 +143,13 @@ She believes deeply in the creative and transformative power of words and in the
     id: "taiwo-jimoh",
     name: "Taiwo Jimoh",
     role: "Author",
-   bio: `Taiwo Jimoh is a storyteller, creative, and Brand strategist, social media manager with a deep love for capturing life through words. With a natural gift for turning thoughts into meaning, she writes stories that reflect resilience, growth, and the beauty of becoming.
+   bio: `Taiwo Jimoh is a brand strategist, digital marketer and creative thinker whose professional journey sits at the intersection of storytelling, strategy, people and ideas. With experience spanning brand development, digital communications, creative strategy, influencer partnerships, event conceptualisation and people management, she has built a career around turning ideas into meaningful experiences and connecting brands with the people they seek to reach. Selfless, driven and perpetually inquisitive.
 
-Her work is inspired by everyday experiences, human emotions, and the quiet strength found in survival. Through her writing, she hopes to connect, inspire, and remind readers that there is power in every story.`,
+  Taiwo has always been drawn to the possibilities of imagination. Her relationship with books began in childhood, nurtured by an aunt who regularly supplied her with books to read and exchange. From her early days as a Wattpad enthusiast to the world-changing experience of reading Chimamanda Ngozi Adichie's Purple Hibiscus, amongst other books, literature became her gateway to worlds beyond her own.
+
+  Interestingly, her first encounter with writing was not driven by an ambition to become an author. It began with journaling, a personal expression of thoughts and observations. She has since learnt to trust her creative instincts, sometimes allowing an idea to take shape long before she has consciously thought it through. Oh! I Survived is the first of many stories she hopes to share with the world.
+
+Beyond the pages, Taiwo is simply a girl who treasures life, family and friendships. She loves laughter, meaningful connections and the freedom to experience life on her own terms. Through her writing, she hopes to awaken something that may have fallen silent in her readers: HOPE, a reminder that, at the very core of our existence, there is always something worth holding on to.`,
     
     image: taiwo_jimoh,
     gallery: [
@@ -166,11 +170,11 @@ Her work is inspired by everyday experiences, human emotions, and the quiet stre
         title: "OH! I SURVIVED",
         cover: oh_i_survived,
         year: "2026",
-        description: `Oh, I Survived follows the intertwined journeys of several characters, each fighting silent battles the world knows nothing about. From the girl to rebuild after heartbreak, to the young man wrestling with the weight of expectations, to the mother trying to hold her family together while losing herself slowly, every character carries a burden, a dream, and a breaking point.
+        description: `Oh! I Survived follows the intertwined journeys of several characters, each fighting silent battles the world knows nothing about. From the girl rebuilding after heartbreak, to the young man wrestling with the weight of expectations, to the mother trying to hold her family together while losing herself slowly, every character carries a burden, a dream, and a breaking point.
 
 Through moments of pain, resilience, and unexpected connection, their stories overlap in ways that reveal a powerful truth: survival isn't always loud. Sometimes it's waking up one more day, choosing hope when everything feels dark, or finding strength in the smallest places.
 
-As each character navigates loss, identity, love, and healing, they discover that life isn't defined by what broke them, but by what they rose from. Oh, I Survived is a raw, emotional, and uplifting story about the courage it takes to keep breathing, keep fighting, and keep choosing yourself even when life doesn’t make it`,
+As each character navigates loss, identity, love, and healing, they discover that life isn't defined by what broke them, but by what they rose from. Oh! I Survived is a raw, emotional, and uplifting story about the courage it takes to keep breathing, keep fighting, and keep choosing yourself even when life doesn't make it easy.`,
         buyLink:
           "https://docs.google.com/forms/d/1qK3obrGpt6AVUtQs-mBzg3ZFZP0ccNhbwzPIhpzQUC4/edit?ts=69cd7e56",
       },

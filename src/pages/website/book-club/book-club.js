@@ -1,62 +1,77 @@
 import { useState } from "react";
 import { NewNavbar } from "../../../components/website/navbar";
-import { Footer } from "../../../components/website/footer"; 
+import { Footer } from "../../../components/website/footer";
 import "./book-club.css";
 
-const JOIN_FORM = "#";
-const VOLUNTEER_FORM = "#";
+import hero1 from "../../../assets/website/images/book-club/_KIC0785.jpg";
+import hero2 from "../../../assets/website/images/book-club/_KIC0258.jpg";
+import float1 from "../../../assets/website/images/book-club/_KIC0299.jpg";
+import float2 from "../../../assets/website/images/book-club/_KIC0631.jpg";
+import join1 from "../../../assets/website/images/book-club/_KIC0253.jpg";
+import join2 from "../../../assets/website/images/book-club/_KIC0257.jpg";
+
+const JOIN_FORM = "https://forms.gle/uiHGAYWDSH7zQSgL6";
+const DONATE_FORM = "https://forms.gle/SgZ5yeZ4AiwKgE2H7";
+const CONTACT_EMAIL = "support@jolevi.com";
 
 const img = (id, w = 900) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=80`;
 
 const PHOTOS = {
-  hero1: img("1456513080510-7bf3a84b82f8"),
-  hero2: img("1512820790803-83ca734da794"),
-  float1: img("1544716278-ca5e3f4abd8c", 500),
-  float2: img("1524995997946-a1c2e315a42f", 500),
-  join1: img("1497633762265-9d179a990aa6", 600),
-  join2: img("1495446815901-a7297e633e8d", 600),
+  hero1,
+  hero2,
+  float1,
+  float2,
+  join1,
+  join2,
   lagos: img("1507842217343-583bb7270b66"),
   kaduna: img("1481627834876-b7833e8f5570"),
 };
 
 const DRIVES = [
+    {
+    id: "kaduna",
+    city: "Kaduna",
+    country: "Nigeria",
+    title: "Kaduna Prison Book Drive",
+    month: "Feb/March 2027",
+    starts: "2027-02-01",
+    color: "blue",
+    beneficiary: "A correctional centre in Kaduna, to be named",
+    dropoff: "Designated drop-off points in Kaduna will be announced soon.",
+  },
   {
     id: "lagos",
     city: "Lagos",
     country: "Nigeria",
     title: "Lagos Prison Book Drive",
-    month: "December 2026",
-    starts: "2026-12-01",
+    month: "March/April 2027",
+    starts: "2027-03-01",
     color: "orange",
     beneficiary: "A correctional centre in Lagos, to be named",
-    dropoff: "Drop-off points in Lagos will be announced soon.",
-    donateHref: "#",
-  },
-  {
-    id: "kaduna",
-    city: "Kaduna",
-    country: "Nigeria",
-    title: "Kaduna Prison Book Drive",
-    month: "February 2027",
-    starts: "2027-02-01",
-    color: "blue",
-    beneficiary: "A correctional centre in Kaduna, to be named",
-    dropoff: "Drop-off points in Kaduna will be announced soon.",
-    donateHref: "#",
-  },
+    dropoff: "Designated drop-off points in Lagos will be announced soon.",
+  }
 ];
 
+// The drive that starts soonest drives the hero sticker and the default tab
+const NEXT_DRIVE = [...DRIVES].sort((a, b) => new Date(a.starts) - new Date(b.starts))[0];
+
 const OBJECTIVES = [
-  { color: "green", icon: "bi-book-fill", title: "Read more", text: "We challenge each other to finish more books, and we do it together." },
-  { color: "orange", icon: "bi-gift-fill", title: "Give access", text: "We put books in the hands of people who can't easily get them." },
-  { color: "blue", icon: "bi-pencil-fill", title: "Support creators", text: "We help people add their voice to the body of knowledge." },
+  { color: "green", icon: "bi-book-fill", title: "Read more", text: "Challenge ourselves to read more." },
+  { color: "orange", icon: "bi-gift-fill", title: "Give access", text: "Put books in the hands of people who can't easily get them." },
+  { color: "blue", icon: "bi-pencil-fill", title: "Support creators", text: "Help people contribute to the existing body of knowledge." },
   { color: "ink", icon: "bi-lightbulb-fill", title: "Grow knowledge", text: "Through reading, distributing and creating books." },
 ];
 
+const BENEFITS = [
+  { color: "green", icon: "bi-people-fill", text: "Belong to a community of like-minded readers" },
+  { color: "orange", icon: "bi-lightbulb-fill", text: "Grow in knowledge" },
+  { color: "blue", icon: "bi-heart-fill", text: "Be part of a life-changing project" },
+];
+
 const WAYS = [
-  { color: "green", icon: "bi-book-half", title: "Give books", text: "Donate books in excellent condition from your own shelves. Each drive lists the genres it needs most." },
-  { color: "orange", icon: "bi-heart-fill", title: "Fund books", text: "Can't spare books? Your gift buys new ones for the drive's library." },
-  { color: "blue", icon: "bi-people-fill", title: "Volunteer", text: "Help collect, sort and deliver books in your city, or help run the drive day." },
+  { color: "green", icon: "bi-book-half", title: "Donate books", text: "Give books in excellent condition from your own shelves. Each drive names the genres it needs most." },
+  { color: "orange", icon: "bi-heart-fill", title: "Fund book purchases", text: "Can't spare books? Your gift buys new ones for the drive's library." },
+  { color: "blue", icon: "bi-people-fill", title: "Organise and volunteer", text: "Help collect, sort and deliver books in your city, or help run the drive day." },
 ];
 
 const GENRES = [
@@ -93,14 +108,13 @@ const Hero = () => (
     <div className="container">
       <div className="row align-items-center g-5">
         <div className="col-lg-6">
-          {/* <p className="jbc-hero-name">Jolevi Book Club</p> */}
           <h1 className="jbc-hero-title">Shaping our world through the power of books.</h1>
           <p className="jbc-hero-sub">
-            A reader community with chapters in Lagos and Kaduna. We read more, get books to people who can't easily find them, and help new writers be heard.
+            We are a reader community that shapes the world through books: we read more, put books in the hands of people who can't easily get them, and help people add to the body of knowledge. It runs as local chapters, so anyone in any city can join and act where they live.
           </p>
           <div className="jbc-hero-actions">
-            <a href={JOIN_FORM} {...ext(JOIN_FORM)} className="jbc-btn jbc-btn-green">Join the club</a>
-            <a href="#drives" className="jbc-btn jbc-btn-orange">Donate to a drive</a>
+            <a href={JOIN_FORM} {...ext(JOIN_FORM)} className="jbc-btn jbc-btn-green">Join JBC</a>
+            <a href={DONATE_FORM} {...ext(DONATE_FORM)} className="jbc-btn jbc-btn-orange">Donate Books</a>
           </div>
         </div>
         <div className="col-lg-6">
@@ -111,8 +125,8 @@ const Hero = () => (
             <div className="jbc-float jbc-float-2"><Photo src={PHOTOS.float2} alt="A reader with a book" /></div>
             <div className="jbc-sticker">
               <span>Next drive</span>
-              <strong>Lagos</strong>
-              <span>December 2026</span>
+              <strong>{NEXT_DRIVE.city}</strong>
+              <span>{NEXT_DRIVE.month}</span>
             </div>
           </div>
         </div>
@@ -148,7 +162,7 @@ const HowItWorks = () => (
 const Objectives = () => (
   <section className="jbc-section">
     <div className="container">
-      <h2 className="jbc-h2">What the club is for</h2>
+      <h2 className="jbc-h2">What we do</h2>
       <p className="jbc-lead">Everything we run, from a flyer to a full book drive, ties back to these four things.</p>
       <div className="row g-4">
         {OBJECTIVES.map((o) => (
@@ -165,6 +179,60 @@ const Objectives = () => (
   </section>
 );
 
+const Benefits = () => (
+  <section className="jbc-section jbc-tint" id="join">
+    <div className="container">
+      <h2 className="jbc-h2">Member benefits</h2>
+      <p className="jbc-lead">Joining takes two minutes. Here is what you get when you do.</p>
+      <div className="row g-4">
+      {BENEFITS.map((b) => (
+  <div key={b.text} className="col-md-4">
+    <div className={`jbc-way ${b.color}`}>
+      <span className="jbc-icon"><i className={`bi ${b.icon}`} /></span>
+      <h3>{b.text}</h3>
+    </div>
+  </div>
+))}
+      </div>
+      <div className="jbc-section-cta">
+        <a href={JOIN_FORM} {...ext(JOIN_FORM)} className="jbc-btn jbc-btn-green">Join the Club</a>
+      </div>
+    </div>
+  </section>
+);
+
+const Chapters = () => (
+  <section className="jbc-section" id="chapters">
+    <div className="container">
+      <h2 className="jbc-h2">Chapters</h2>
+      <p className="jbc-lead">
+        You belong to the chapter nearest you. Live somewhere else? Join anyway and tell us your city, or form your own chapter. Sign-ups show us where to open next.
+      </p>
+      <div className="row g-4">
+        {DRIVES.map((d) => (
+          <div key={d.id} className="col-md-4">
+            <a href={JOIN_FORM} {...ext(JOIN_FORM)} className={`jbc-chapter ${d.color}`}>
+              <Photo src={PHOTOS[d.id]} alt={`${d.city} chapter`} icon="bi-geo-alt-fill" />
+              <div className="jbc-chapter-info">
+                <h3>{d.city}</h3>
+                <p>Next drive: {d.month}</p>
+                <p>Join the {d.city} chapter →</p>
+              </div>
+            </a>
+          </div>
+        ))}
+        <div className="col-md-4">
+          <a href={JOIN_FORM} {...ext(JOIN_FORM)} className="jbc-chapter jbc-chapter-new">
+            <span className="jbc-icon"><i className="bi bi-plus-lg" /></span>
+            <h3>Form your chapter</h3>
+            <p>Start a JBC chapter in your city.</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+);
+
 const Drives = ({ active, setActive }) => {
   const drive = DRIVES.find((d) => d.id === active);
   const days = daysUntil(drive.starts);
@@ -174,7 +242,7 @@ const Drives = ({ active, setActive }) => {
       <div className="container">
         <h2 className="jbc-h2">Book drives</h2>
         <p className="jbc-lead">
-          Members donate books from their own libraries, or buy new ones, to set up a library in a prison, school, public space or community. Each chapter runs its own drive.
+          You can donate books from your own library, or buy new ones, to set up a library in a public place, prison, school or community.
         </p>
         <div className="jbc-tabs" role="tablist">
           {DRIVES.map((d) => (
@@ -210,13 +278,14 @@ const Drives = ({ active, setActive }) => {
               </header>
               <dl className="jbc-card-details">
                 <div><dt>Beneficiary</dt><dd>{drive.beneficiary}</dd></div>
+                <div><dt>How to take part</dt><dd>Donate books, fund book purchases, or organise and volunteer to make the drive succeed.</dd></div>
+                <div><dt>What we accept</dt><dd>Books in excellent condition from the genre list below. Each drive names the genres its beneficiary needs most.</dd></div>
                 <div><dt>Drop-off</dt><dd>{drive.dropoff}</dd></div>
-                <div><dt>What we accept</dt><dd>Books in excellent condition. The genres this drive needs most will be listed here once the beneficiary is confirmed.</dd></div>
               </dl>
               <div className="jbc-card-actions">
-                <a href={drive.donateHref} {...ext(drive.donateHref)} className="jbc-btn jbc-btn-orange">Donate to the {drive.city} drive</a>
-                <a href={JOIN_FORM} {...ext(JOIN_FORM)} className="jbc-btn jbc-btn-green-outline">Give books</a>
-                <a href={VOLUNTEER_FORM} {...ext(VOLUNTEER_FORM)} className="jbc-link">Volunteer in {drive.city}</a>
+                <a href={DONATE_FORM} {...ext(DONATE_FORM)} className="jbc-btn jbc-btn-orange">Donate to the {drive.city} drive</a>
+                <a href={JOIN_FORM} {...ext(JOIN_FORM)} className="jbc-btn jbc-btn-green-outline">Join the {drive.city} chapter</a>
+                <a href={JOIN_FORM} {...ext(JOIN_FORM)} className="jbc-link">Volunteer in {drive.city}</a>
               </div>
             </article>
           </div>
@@ -225,26 +294,6 @@ const Drives = ({ active, setActive }) => {
     </section>
   );
 };
-
-const Ways = () => (
-  <section className="jbc-section">
-    <div className="container">
-      <h2 className="jbc-h2">Three ways to take part</h2>
-      <p className="jbc-lead">Be part of a community of like-minded readers, grow in knowledge, and help run a life-changing project.</p>
-      <div className="row g-4">
-        {WAYS.map((w) => (
-          <div key={w.title} className="col-md-4">
-            <div className={`jbc-way ${w.color}`}>
-              <span className="jbc-icon"><i className={`bi ${w.icon}`} /></span>
-              <h3>{w.title}</h3>
-              <p>{w.text}</p>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-);
 
 const Genres = () => (
   <section className="jbc-section jbc-tint">
@@ -265,30 +314,6 @@ const Genres = () => (
   </section>
 );
 
-const Chapters = ({ onPick }) => (
-  <section className="jbc-section">
-    <div className="container">
-      <h2 className="jbc-h2">Find your chapter</h2>
-      <p className="jbc-lead">
-        You belong to the chapter nearest you. Live somewhere else? Join anyway and tell us your city. Sign-ups show us where to open next.
-      </p>
-      <div className="row g-4">
-        {DRIVES.map((d) => (
-          <div key={d.id} className="col-md-6">
-            <a href="#drives" className={`jbc-chapter ${d.color}`} onClick={() => onPick(d.id)}>
-              <Photo src={PHOTOS[d.id]} alt={`${d.city} chapter`} icon="bi-geo-alt-fill" />
-              <div className="jbc-chapter-info">
-                <h3>{d.city}</h3>
-                <p>Next drive: {d.month}</p>
-              </div>
-            </a>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-);
-
 const JoinBand = () => (
   <section className="jbc-join">
     <div className="jbc-join-book left"><Photo src={PHOTOS.join1} alt="" /></div>
@@ -297,12 +322,15 @@ const JoinBand = () => (
       <h2>Pick a book. Pass one on.</h2>
       <p>Joining takes two minutes. Tell us where you are and how you'd like to take part.</p>
       <a href={JOIN_FORM} {...ext(JOIN_FORM)} className="jbc-btn jbc-btn-white">Join Jolevi Book Club</a>
+      <p className="jbc-join-contact">
+        Questions? Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+      </p>
     </div>
   </section>
 );
 
 const BookClub = () => {
-  const [active, setActive] = useState("lagos");
+  const [active, setActive] = useState(NEXT_DRIVE.id);
 
   return (
     <>
@@ -310,10 +338,10 @@ const BookClub = () => {
       <Hero />
       <HowItWorks />
       <Objectives />
+      <Benefits />
+      <Chapters />
       <Drives active={active} setActive={setActive} />
-      <Ways />
       <Genres />
-      <Chapters onPick={setActive} />
       <JoinBand />
       <Footer />
     </>

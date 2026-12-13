@@ -309,7 +309,7 @@ const Store = () => {
       <NewNavbar />
 
       {/* HERO */}
-      <section className="jst-hero">
+      {/* <section className="jst-hero">
         <div className="jst-hero-inner">
           <div className="jst-hero-left">
             <span className="jst-kicker"><span className="jst-kicker-dot" />Jolevi Store</span>
@@ -324,10 +324,32 @@ const Store = () => {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
+
+      <section className="jst-hero">
+  <div className="jst-hero-inner">
+    <div className="jst-hero-left">
+      <span className="jst-kicker"><span className="jst-kicker-dot" />Jolevi Store</span>
+      <h1 className="jst-hero-title">
+        Stories & <em>Gifts</em><br />Worth Sharing
+      </h1>
+      <p className="jst-hero-sub">
+        Books that challenge your mind. Cards that move hearts. One store, thoughtfully curated.
+      </p>
+      <a href="#store-products" className="jst-hero-btn">Browse the store ↓</a>
+      <div className="jst-hero-bottom">
+        <div className="jst-stats">
+          <div><span className="jst-stat-num">{counts.Books}</span><span className="jst-stat-label">Books</span></div>
+          <div><span className="jst-stat-num">{counts.Cards}</span><span className="jst-stat-label">Card Designs</span></div>
+          <div><span className="jst-stat-num">{REVIEWS.length}+</span><span className="jst-stat-label">Reviews</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
       {/* FILTER BAR */}
-      <div className="jst-bar">
+     <div className="jst-bar" id="store-products">
         <div className="jst-bar-inner">
           <div className="jst-search-wrap">
             <button className="jst-search-ico" type="button"
@@ -388,7 +410,7 @@ const Store = () => {
       )}
 
       {/* CTA */}
-      <section className="jst-cta">
+      {/* <section className="jst-cta">
         <div className="jst-cta-inner">
           <h2 className="jst-cta-title">Ready to dive in?</h2>
           <p className="jst-cta-sub">Secure your copies and make someone's day — including your own.</p>
@@ -406,7 +428,7 @@ const Store = () => {
             <a href="https://rhbooks.com.ng/product/wetin-my-eyes-don-see-for-lagos-an-anthology/" target="_blank" rel="noopener noreferrer">Wetin My Eyes Don See For Lagos →</a>
           </div>
         </div>
-      </section>
+      </section> */}
 
       <ReviewsSection />
       <Footer />

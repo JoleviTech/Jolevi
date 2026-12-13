@@ -175,13 +175,16 @@ const books = [
   },
   {
     title: "Wetin My Eyes Don See For Kaduna",
-    brief: "Wetin My Eyes Don See For Kaduna",
+    brief: "Different voices rise in tribute, painting with language the history, pride, resilience, and spirit that make Kaduna truly timeless.",
     cover: wmedsfk,
+    full: true,
   },
   {
     title: "Oh! I Survived",
-    brief: "Oh! I Survived",
+    brief: "Oh! I Survived follows overlapping lives and quiet battles, showing that survival isn't always loud and that we're defined not by what breaks us but by what we rise from.",
     cover: oisurvived,
+    cta: { text: "Pre-order", href: "https://forms.gle/S4Jt3XjSsP9PUW5t7" },
+    full: true,
   },
 ];
 
@@ -277,10 +280,9 @@ const BookTile = ({ book }) => {
       <div className="book-art">
         <img src={book.cover} alt={book.title} className="book-cover" />
       </div>
-      <p className="book-brief">{book.brief}</p>
-      <div className="book-action">
-        <PreOrderBtn />
-      </div>
+   <div className="book-action">
+  <PreOrderBtn text={book.cta?.text} href={book.cta?.href} />
+</div>
     </article>
   );
 };

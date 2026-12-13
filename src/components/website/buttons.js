@@ -92,15 +92,14 @@ export const JoinTheTeamBtn = () => (
   </FormBtn>
 );
 
-export const PreOrderBtn = () => (
-  <FormBtn
-    href="https://docs.google.com/forms/d/e/1FAIpQLSddijfqcoguOfqv5-QiE-jH4-g3LUnRrAA_qkp6Lo5NhK17iQ/viewform?usp=sharing&ouid=112731816547039664331"
-    btnClass="WorkWithUsBtnn btnText"
-  >
-    Buy Book
+const DEFAULT_PREORDER_HREF =
+  "https://docs.google.com/forms/d/e/1FAIpQLSddijfqcoguOfqv5-QiE-jH4-g3LUnRrAA_qkp6Lo5NhK17iQ/viewform?usp=sharing&ouid=112731816547039664331";
+
+export const PreOrderBtn = ({ text = "Buy Book", href = DEFAULT_PREORDER_HREF }) => (
+  <FormBtn href={href} btnClass="WorkWithUsBtnn btnText">
+    {text}
   </FormBtn>
 );
-
 
 // export const WorkWithUsBtn = () => {
 //   return (

@@ -40,7 +40,7 @@
 .jbc-hero::after { content: ""; position: absolute; width: 180px; height: 180px; border-radius: 50%; border: 22px solid var(--jbc-blue); opacity: 0.18; bottom: -70px; left: 38%; }
 .jbc-hero .container { position: relative; z-index: 1; }
 .jbc-hero-name { display: inline-block; background: #fff; color: var(--jbc-green-dark); font-weight: 700; padding: 8px 18px; border-radius: 12px; margin-bottom: 22px; }
-.jbc-hero-title { font-size: clamp(2.6rem, 6vw, 4.6rem); font-weight: 700; line-height: 1.04; margin-bottom: 22px; }
+.jbc-hero-title { font-size: clamp(2rem, 4vw, 3.1rem); font-weight: 700; line-height: 1.12; margin-bottom: 22px; }
 .jbc-hero-sub { max-width: 48ch; color: #333; line-height: 1.7; font-size: 1.12rem; margin-bottom: 34px; }
 .jbc-hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
 
@@ -170,3 +170,20 @@
 @media (prefers-reduced-motion: reduce) {
   .jbc-btn, .jbc-objective, .jbc-chapter .jbc-photo { transition: none; }
 }
+
+.jbc-section-cta { margin-top: 40px; }
+
+.jbc-chapter-new {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  text-align: center; padding: 28px; background: var(--jbc-green);
+  transition: transform 0.2s;
+}
+.jbc-chapter-new:hover { transform: translateY(-6px); color: #fff; }
+.jbc-chapter-new .jbc-icon { color: #fff; }
+.jbc-chapter-new h3 { font-size: 1.9rem; font-weight: 700; margin: 0 0 8px; }
+.jbc-chapter-new p { margin: 0; font-weight: 700; max-width: 22ch; }
+
+.jbc-chapter-info p + p { margin-top: 6px; text-decoration: underline; text-underline-offset: 4px; }
+
+.jbc-join p.jbc-join-contact { margin: 28px auto 0; font-size: 1rem; }
+.jbc-join-contact a { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
