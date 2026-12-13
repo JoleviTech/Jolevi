@@ -68,11 +68,6 @@ const BENEFITS = [
   { color: "blue", icon: "bi-heart-fill", text: "Be part of a life-changing project" },
 ];
 
-const WAYS = [
-  { color: "green", icon: "bi-book-half", title: "Donate books", text: "Give books in excellent condition from your own shelves. Each drive names the genres it needs most." },
-  { color: "orange", icon: "bi-heart-fill", title: "Fund book purchases", text: "Can't spare books? Your gift buys new ones for the drive's library." },
-  { color: "blue", icon: "bi-people-fill", title: "Organise and volunteer", text: "Help collect, sort and deliver books in your city, or help run the drive day." },
-];
 
 const GENRES = [
   { group: "Money and work", items: ["Economics", "Personal Finance", "Business and Entrepreneurship", "Leadership and Management", "Career Development", "Marketing and Sales"] },
