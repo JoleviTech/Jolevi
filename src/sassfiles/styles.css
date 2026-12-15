@@ -645,7 +645,7 @@ p {
   content: "";
   position: absolute;
   background-color: #2e3133;
-  height: 80vh;
+  height: 100%;
   width: 100%;
   top: 0px;
   right: 0px;
@@ -655,7 +655,7 @@ p {
 }
 
 .LandingPageHeroBgg {
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .LandingPageHeroBg {
@@ -666,8 +666,9 @@ p {
   right: 0px;
   bottom: 0px;
   left: 0px;
-  height: 80vh;
+  min-height: 80vh;
   width: 100%;
+  padding-top: 5rem;
 }
 
 .LandingPageHeroBg h1 {
@@ -693,10 +694,10 @@ p {
 @media only screen and (max-width: 725px) {
   .LandingPageHeroBgg::before {
     content: "";
-    height: 70vh;
+    height: 100%;
   }
   .LandingPageHeroBg {
-    height: 70vh;
+    min-height: 70vh;
   }
 }
 .processesNumber {
@@ -5855,6 +5856,15 @@ html, body {
 }
 .author-card:hover .card-cta-arrow {
   transform: translateX(4px);
+}
+
+.author-card[data-author=taiwo] .author-card-image {
+  -o-object-position: center 0%;
+     object-position: center 0%;
+  transform-origin: center top;
+}
+.author-card[data-author=taiwo]:hover .author-card-image {
+  transform: scale(1.04);
 }
 
 .author-card-accent-shape {

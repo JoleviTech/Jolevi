@@ -151,11 +151,11 @@ She believes deeply in the creative and transformative power of words and in the
 
 Beyond the pages, Taiwo is simply a girl who treasures life, family and friendships. She loves laughter, meaningful connections and the freedom to experience life on her own terms. Through her writing, she hopes to awaken something that may have fallen silent in her readers: HOPE, a reminder that, at the very core of our existence, there is always something worth holding on to.`,
     
-    image: taiwo_jimoh,
+    image: taiwo_jimoh_3,
     gallery: [
-      { src: taiwo_jimoh_3, alt: "Taiwo Jimoh" },
       { src: taiwo_jimoh, alt: "Taiwo Jimoh" },
       { src: taiwo_jimoh_2, alt: "Taiwo Jimoh" },
+      { src: taiwo_jimoh_3, alt: "Taiwo Jimoh" },
       { src: taiwo_jimoh_4, alt: "Taiwo Jimoh" },
     ],
     accentColor: "#5eb251",
