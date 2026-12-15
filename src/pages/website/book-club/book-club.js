@@ -158,7 +158,6 @@ const Objectives = () => (
   <section className="jbc-section">
     <div className="container">
       <h2 className="jbc-h2">What we do</h2>
-      <p className="jbc-lead">Everything we run, from a flyer to a full book drive, ties back to these four things.</p>
       <div className="row g-4">
         {OBJECTIVES.map((o) => (
           <div key={o.title} className="col-sm-6 col-lg-3 jbc-objective-col">

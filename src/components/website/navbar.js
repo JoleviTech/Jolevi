@@ -3,7 +3,7 @@ import { Link, NavLink, useLocation } from "react-router-dom";
 import jolevilogo from "../../assets/website/icons/logo/jolevilogo.png";
 
 const NAV_ITEMS = [
-  { label: "Home", to: "/" },
+  // { label: "Home", to: "/" },
   { label: "About", to: "/about" },
   { label: "Services", to: "/services" },
   {
@@ -22,6 +22,7 @@ const NAV_ITEMS = [
   //   ],
   // },
   { label: "Authors", to: "/authors" },
+  { label: "Book Club", to: "/book-club" },
   { label: "Events", to: "/events" },
   { label: "Contact", to: "/contact" },
 ];

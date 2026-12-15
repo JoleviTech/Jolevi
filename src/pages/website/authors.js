@@ -153,9 +153,9 @@ Beyond the pages, Taiwo is simply a girl who treasures life, family and friendsh
     
     image: taiwo_jimoh,
     gallery: [
+      { src: taiwo_jimoh_3, alt: "Taiwo Jimoh" },
       { src: taiwo_jimoh, alt: "Taiwo Jimoh" },
       { src: taiwo_jimoh_2, alt: "Taiwo Jimoh" },
-      { src: taiwo_jimoh_3, alt: "Taiwo Jimoh" },
       { src: taiwo_jimoh_4, alt: "Taiwo Jimoh" },
     ],
     accentColor: "#5eb251",
